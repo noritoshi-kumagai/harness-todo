@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "env": {
+    "node": true,
+    "es2024": true
+  },
+  "plugins": ["typescript"],
+  "ignorePatterns": ["coverage/**", "playwright-report/**", "test-results/**"]
+}
